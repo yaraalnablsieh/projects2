@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tickets Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: rgb(90, 33, 55);
+      background-color: #fffafa;
+    }
+
+    header {
+      background-color: rgb(243, 186, 206);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 60px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      width: 150px;
+    }
+
+    .links2 {
+      text-transform: capitalize;
+      text-decoration: none;
+      margin: 0 10px;
+      padding: 10px;
+      color: rgb(221, 73, 122);
+      font-weight: bold;
+    }
+
+    h1 {
+      text-align: center;
+      color: #b03c65;
+      font-style: italic;
+      font-family: 'Lucida Sans Regular', sans-serif;
+      margin-top: 40px;
+    }
+
+    h2, h3 {
+      font-family: 'Lucida Sans Regular', sans-serif;
+      font-style: italic;
+      color: rgb(180, 60, 101);
+    }
+
+    h3 {
+      color: #702c3c;
+    }
+
+    p {
+      font-size: medium;
+      color: #551c1c;
+    }
+
+    .tickets-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      padding: 15px;
+    }
+
+    .table {
+      border: 2px solid rgba(205, 92, 92, 0.089);
+      width: 350px;
+      padding: 10px;
+      background-color: rgb(255, 240, 245);
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      flex: 1;
+       flex-direction: column;
+        align-items: center;
+        margin: 15px 13px;
+    }
+
+    .Images {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .btn {
+      background-color: rgb(221, 73, 122);
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 18px;
+      font-size: medium;
+      display: inline-block;
+      margin-top: 15px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: rgb(180, 60, 101);
+      cursor: pointer;
+    }
+
+    .refund-section {
+      width: 80%;
+      margin: 40px auto;
+      text-align: center;
+      background-color: #ffeaf0;
+      padding: 30px;
+      border-radius: 10px;
+      border: 2px solid #f3bacf;
+    }
+
+    .refund-section img {
+      width: 35%;
+      height: 450px;
+      margin-top: 20px;
+      border: 2px solid #b03c65;
+      border-radius: 8px;
+    }
+
+    .refund-note {
+      margin-top: 15px;
+      color: #702c3c;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: rgb(243, 186, 206);
+      padding: 40px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo-footer {
+      width: 200px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .li-a {
+      text-decoration: none;
+      color: rgb(221, 73, 122);
+      font-size: 16px;
+    }
+
+ #footer {
+  background-color: rgb(243, 186, 206);
+  padding: 40px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  text-align: center;
+}
+
+.logo-footer {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.li-a {
+  text-decoration: none;
+  color: rgb(221, 73, 122);
+  font-size: 16px;
+  display: block;
+  margin: 5px 0;
+}
+
+#li-a-div, #ql {
+  padding-top: 20px;
+}
+
+b {
+  color: rgb(221, 73, 122);
+  font-size: 24px;
+}
+
+.smedia {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  padding: 1%;
+  margin: 10px;
+  background-color: white;
+  border: 1px solid grey;
+  object-fit: cover;
+}
+
+.smedia-b {
+  padding-top: 20px;
+}
+
+#smedia-div {
+  clear: both;
+  text-align: center;
+  padding-top: 20px;
+  width: 100%;
+}
+
+.footer-note {
+  width: 100%;
+  text-align: center;
+  padding-top: 20px;
+  color: #8b3a3a;
+  font-size: 14px;
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <img class="logo" src="logo3 - Copy.png" alt="Festival Logo" />
+    <nav>
+      <a class="links2" href="#">About</a>
+      <a class="links2" href="#">Events</a>
+      <a class="links2" href="gallary.html">Gallery</a>
+      <a class="links2" href="#">Contact Us</a>
+    </nav>
+  </header>
+
+  <h1>Tickets You May Like</h1>
+
+  <div class="tickets-container">
+    <div class="table">
+      <img src="e88043eb-813f-4127-8955-64c30ea69b06.png" alt="VIP Ticket" class="Images" />
+      <h2>VIP</h2>
+      <p>Front row seats, backstage access, free drink.</p>
+      <h3>Price</h3>
+      <p>$150</p>
+      <a href="#" class="btn">Book Now</a>
+    </div>
+
+    <div class="table">
+      <img src="e88043eb-813f-4127-8955-64c30ea69b06.png" alt="One Day Entry" class="Images" />
+      <h2>One Day Entry</h2>
+      <p>Access to all events on one day.</p>
+      <h3>Price</h3>
+      <p>$50</p>
+      <a href="#" class="btn">Book Now</a>
+    </div>
+
+    <div class="table">
+      <img src="e88043eb-813f-4127-8955-64c30ea69b06.png" alt="Full Entry" class="Images" />
+      <h2>Full Entry</h2>
+      <p>Access to all days and events.</p>
+      <h3>Price</h3>
+      <p>$90</p>
+      <a href="#" class="btn">Book Now</a>
+    </div>
+  </div>
+
+  <section class="refund-section">
+    <h2>REFUND POLICY</h2>
+    <p>You can refund the ticket value up to 7 days before the festival date. After that, refunds are not possible.</p>
+    <img src="d67f4c61-0e20-44dc-bd18-9b09d9b07690.png" alt="Refund Policy" />
+    <p class="refund-note">Please make sure to review the policy before purchasing any ticket.</p>
+  </section>
+
+  <footer>
+   
+
+   <div id="footer">
+  <div>
+    <img class="logo-footer" src="logo3.png" alt="Footer Logo" />
+  </div>
+
+  <ul>
+    <h1><b>About</b></h1>
+    <li><a class="li-a" href="#">About Us</a></li>
+    <li><a class="li-a" href="#">Contact Us</a></li>
+    <li><a class="li-a" href="#">Feedback</a></li>
+  </ul>
+
+  <div id="li-a-div">
+    <h1 id="ql"><b>Quick Links</b></h1>
+    <li><a class="li-a" href="#">Location & Map</a></li>
+    <li><a class="li-a" href="#">Food Vendors</a></li>
+  </div>
+
+  <div id="smedia-div">
+    <h1 class="smedia-b"><b>Social</b></h1>
+    <a href="#"><img class="smedia" src="FImage 2025-05-28 at 17.53.54_02f367b3.jpg" alt="Facebook"></a>
+    <a href="#"><img class="smedia" src="instaImage 2025-05-28 at 17.53.50_999bbac9 - Copy.jpg" alt="Instagram"></a>
+    <a href="#"><img class="smedia" src="xImage 2025-05-28 at 17.53.46_4d779f82.jpg" alt="X Twitter" /></a>
+  </div>
+
+  <div class="footer-note">
+    &copy; 2025 Amwaj Festival. All rights reserved.
+  </div>
+</div>
